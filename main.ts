@@ -1,3 +1,9 @@
+// Lantern Keep — hold the light against the dark.
+// The player steers the lighthouse beam with the mouse and burns the
+// shadow wisps down before any of them can reach the lantern.
+// This file is the hand-in program: it gathers the game, the screenshots
+// and the dossier into one submission package for the make.fun bounty.
+// Run it with: MAKEFUN_OUTPUT_DIR=out node main.ts
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
